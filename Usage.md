@@ -46,18 +46,18 @@ $vertex2 = $graph->createVertex(2, ['name' => 'Vertex 2']);
 $undirectedEdge = $graph->createUndirectedEdge($vertex1, $vertex2, ['name' => 'Bridge 1']);
 $directedEdge = $graph->createDirectedEdge($vertex2, $vertex1, ['name' => 'Bridge 2']);
 ```
-## Get Attribute
+## Get Attribute(s)
 ```php
 use Graphita\Graphita\Graph;
 
-// Set before Use
+// Set before use
 $graph = new Graph(['name' => 'Euler Graph']);
 $vertex1 = $graph->createVertex(1, ['name' => 'Vertex 1']);
 $vertex2 = $graph->createVertex(2, ['name' => 'Vertex 2']);
 $undirectedEdge = $graph->createUndirectedEdge($vertex1, $vertex2, ['name' => 'Bridge 1']);
 $directedEdge = $graph->createDirectedEdge($vertex2, $vertex1, ['name' => 'Bridge 2']);
 
-// Get All Attrbutes
+// Get All Attributes
 $attributes = $graph->getAttributes(); // ['name' => 'Euler Graph']
 $attributes = $vertex1->getAttributes(); // ['name' => 'Vertex 1']
 $attributes = $undirectedEdge->getAttributes(); // ['name' => 'Bridge 1']
@@ -74,12 +74,12 @@ $vertexColor = $vertex1->getAttribute('color', 'Green'); // Green
 $edgeColor = $undirectedEdge->getAttribute('color', 'Blue'); // Blue
 ```
 
-## Set / Update Attribute
+## Set / Update Attribute(s)
 
 ```php
 use Graphita\Graphita\Graph;
 
-// Set before Use
+// Set before use
 $graph = new Graph(['name' => 'Euler Graph']);
 $vertex1 = $graph->createVertex(1, ['name' => 'Vertex 1']);
 $vertex2 = $graph->createVertex(2, ['name' => 'Vertex 2']);
