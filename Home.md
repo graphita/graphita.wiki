@@ -1,2 +1,3 @@
 This package provides an easy way to quickly simulate [Graph Theory](https://en.wikipedia.org/wiki/Graph_theory).
+
 Graphs can be used to model many types of relations and processes in physical, biological, social and information systems. Many practical problems can be represented by graphs. Emphasizing their application to real-world systems, the term network is sometimes defined to mean a graph in which attributes (e.g. names) are associated with the vertices and edges, and the subject that expresses and understands real-world systems as a network is called [network science](https://en.wikipedia.org/wiki/Network_science).
