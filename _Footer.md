@@ -1,1 +1,1 @@
-[Home](https://github.com/graphita/graphita/wiki) | [Installation](https://github.com/graphita/graphita/wiki/Installation) | [Updating](https://github.com/graphita/graphita/wiki/Updating) | [Usage](https://github.com/graphita/graphita/wiki/Usage)
+[Home](https://github.com/graphita/graphita/wiki) | [Installation](https://github.com/graphita/graphita/wiki/Installation) | [Updating](https://github.com/graphita/graphita/wiki/Updating) | [Basic Usage](https://github.com/graphita/graphita/wiki/Basic-Usage) | [Advance Usage](https://github.com/graphita/graphita/wiki/Advance-Usage)
