@@ -33,3 +33,45 @@ $vertex1 = $graph->createVertex(1);
 $vertex2 = $graph->createVertex(2);
 $directedEdge = $graph->createDirectedEdge($vertex1, $vertex2);
 ```
+
+# Attributes
+Every Graph / Vertex / Edge can store attributes.
+## Predefined Attribute
+```php
+use Graphita\Graphita\Graph;
+
+$graph = new Graph(['name' => 'Euler Graph']);
+$vertex1 = $graph->createVertex(1, ['name' => 'Vertex 1']);
+$vertex2 = $graph->createVertex(2, ['name' => 'Vertex 2']);
+$undirectedEdge = $graph->createUndirectedEdge($vertex1, $vertex2, ['name' => 'Bridge 1']);
+$directedEdge = $graph->createDirectedEdge($vertex2, $vertex1, ['name' => 'Bridge 2']);
+```
+## Get Attribute
+```php
+use Graphita\Graphita\Graph;
+
+// Set before Use
+$graph = new Graph(['name' => 'Euler Graph']);
+$vertex1 = $graph->createVertex(1, ['name' => 'Vertex 1']);
+$vertex2 = $graph->createVertex(2, ['name' => 'Vertex 2']);
+$undirectedEdge = $graph->createUndirectedEdge($vertex1, $vertex2, ['name' => 'Bridge 1']);
+$directedEdge = $graph->createDirectedEdge($vertex2, $vertex1, ['name' => 'Bridge 2']);
+
+// Get All Attrbutes
+$attributes = $graph->getAttributes(); // ['name' => 'Euler Graph']
+$attributes = $vertex1->getAttributes(); // ['name' => 'Vertex 1']
+$attributes = $undirectedEdge->getAttributes(); // ['name' => 'Bridge 1']
+$attributes = $directedEdge->getAttributes(); // ['name' => 'Bridge 2']
+
+// Get Specific Attribute
+$graphName = $graph->getAttribute('name'); // Euler Graph
+$vertexName = $vertex1->getAttribute('name'); // Vertex 1
+$edgeName = $undirectedEdge->getAttribute('name'); // Bridge 1
+
+// Get Specific Attribute with Default
+$graphColor = $graph->getAttribute('color', 'Red'); // Red
+$vertexColor = $vertex1->getAttribute('color', 'Green'); // Green
+$edgeColor = $undirectedEdge->getAttribute('color', 'Blue'); // Blue
+```
+
+## Set / Update Attribute
