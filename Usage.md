@@ -75,3 +75,29 @@ $edgeColor = $undirectedEdge->getAttribute('color', 'Blue'); // Blue
 ```
 
 ## Set / Update Attribute
+
+```php
+use Graphita\Graphita\Graph;
+
+// Set before Use
+$graph = new Graph(['name' => 'Euler Graph']);
+$vertex1 = $graph->createVertex(1, ['name' => 'Vertex 1']);
+$vertex2 = $graph->createVertex(2, ['name' => 'Vertex 2']);
+$undirectedEdge = $graph->createUndirectedEdge($vertex1, $vertex2, ['name' => 'Bridge 1']);
+$directedEdge = $graph->createDirectedEdge($vertex2, $vertex1, ['name' => 'Bridge 2']);
+
+// Set / Update Specific Attribute
+$graph->setAttribute('name', 'Euler Graph');
+$vertex1->setAttribute('name', 'Vertex 1');
+$vertex2->setAttribute('name', 'Vertex 2');
+$undirectedEdge->setAttribute('destination', 'Kneiphof');
+$directedEdge->setAttribute('destination', 'Lomse');
+
+// Set / Update Many Attributes
+$graph->setAttributes(['name' => 'Euler Graph', 'year' => 1736]);
+$vertex1->setAttributes(['name' => 'Vertex 1', 'color' => 'Red']);
+$vertex2->setAttributes(['name' => 'Vertex 2', 'color' => 'Green']);
+$undirectedEdge->setAttributes(['name' => 'Bridge 1', 'destination' => 'Kneiphof']);
+$directedEdge->setAttributes(['name' => 'Bridge 2', 'destination' => 'Lomse']);
+
+```
